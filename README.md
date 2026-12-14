@@ -1,23 +1,23 @@
-# PetShop documentation site
+# SnUp documentation site
 
-Static HTML documentation for [PetShop](https://petshop.dakidarts.com), the complete
-neighbourhood pet shop platform for Django.
+Static HTML documentation for [SnUp](https://snup.dakidarts.com), the complete
+podcast webapp platform for Django.
 
-Live: <https://petshop.dakidarts.com>
-Demo: <https://demo-petshop.dakidarts.com>
+Live: <https://snup.dakidarts.com>
+Demo: <https://demo-snup.dakidarts.com>
 
 This directory is its own Git repository. It is generated from
-`scripts/build_documentation.py` in the main PetShop checkout; do not hand-edit
+`scripts/build_documentation.py` in the main SnUp checkout; do not hand-edit
 the generated HTML.
 
 ## Publish
 
 Use a static host (Cloudflare Pages or equivalent):
 
-- Repository: `git@github.com:dakidarts/petshop-docs.git`
+- Repository: `git@github.com:dakidarts/snup-docs.git`
 - Build command: none
 - Output directory: repository root
-- Custom domain: `petshop.dakidarts.com`
+- Custom domain: `snup.dakidarts.com`
 
 Every push to `main` deploys. The site uses relative links and works from
 `file://` or any static host.
@@ -25,7 +25,7 @@ Every push to `main` deploys. The site uses relative links and works from
 ## Regenerate
 
 ```bash
-cd /path/to/petshop
+cd /path/to/snup
 .venv/bin/python scripts/build_documentation.py
 # codester edition:
 .venv/bin/python scripts/build_documentation.py --edition codester
